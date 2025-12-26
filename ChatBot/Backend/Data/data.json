@@ -1,0 +1,151 @@
+{
+  "intents": [
+    {
+      "tag": "Bus_route_planning",
+      "questions": [
+        "Can you suggest a bus route from {source} to {destination}?",
+        "Which bus should I take to reach {destination} from {source}?",
+       "Buses from {source} to {destination}",
+       "Bus route to {destination} from {source}"
+      ],
+      "responses": [
+        "You can take buses {bus_routes} from **{source}** to **{destination}**.",
+        "Buses from **{source}** to **{destination}** are {bus_routes}.",
+       "{bus_routes} are the buses from **{source}** to **{destination}**"
+      ]
+    },
+    {
+      "tag": "Bus_timing",
+      "questions": [
+        "What time does the next bus will arrive?",
+        "Next bus from {source} to {destination}",
+        "When is my next bus from {source} to {destination}?",
+       "Next {noOfBuses} from {source} to {destination}",
+      "When will the next bus arrive?",
+      "What time is the next bus from [source] to [destination]?"
+      ],
+      "responses": [
+        "Next bus from {source} to {destination} will be at {time}. Upcoming bus: {busNumber}",
+        "Next bus will arrive in {minutes} minutes. Upcoming bus: {busNumber}",
+        "{busNumber} will be arriving in {minutes}",
+        "{busNumber} will be arriving at {time}."
+      ]
+    },
+    {
+      "tag": "bus_fare",
+      "questions": [
+        "How much does the bus ticket cost?",
+        "Bus ticket from {source} to {destination}",
+        "Cost of the bus ticket from {source} to {destination}",
+        "Bus fare from {source} to {destination}"
+      ],
+      "responses": 
+        "The ticket cost from **{source}** to **{destination}** differs based on the type of Bus Service: \n{fare_list}"
+      
+    },
+    {
+      "tag": "bus_switching",
+      "questions": [
+      "Where do I need to switch bus from {source} to {destination}?",
+     "Interchange bus stop from {source} to {destination}."
+      ],
+      "responses": [
+       "You need to switch to bus {busNumber} from {switchStop}.",
+       "Get down at {switchStop} and board bus {busNumber} to {destination}.",
+      "From {switchStop} take {busNumber} to {destination}"
+      ] 
+    },
+    {
+      "tag": "Metro_train_route_planning",
+      "questions": [
+      "Metro from {source} to {destination}",
+     "Which line I need to take from {source} to {destination}?",
+     "Metro train between {source} to {destination}"
+      ],
+      "responses": [
+        "You can take the **{endPoint} metro** from **{source}** to **{destination}**. Distance : **{distance} km**",
+        "From **{source}** to **{destination}** you can take the **{endPoint} metro** . Distance : **{distance} km**",
+        "Take **{endPoint1} metro** from **{source}** and exchange at **{exchangeStation}** metro station and take **{endPoint2} metro** to reach **{destination}**. Distance : **{distance} km**"
+      ]
+    },
+    {
+      "tag": "Metro_train_timing",
+      "questions": [
+        "What time does the next metro arrive?",
+        "Next metro from {source} to {destination}",
+       "What time is the next metro train from [source] to [destination]?"
+      ],
+      "responses": [
+        "Next metro train will arrive in {minutes} minutes.",
+        "Metro train will arrive at {time} in {source} metro station"
+      ]
+    },
+    {
+      "tag": "Metro_train_fare",
+      "questions": [
+       "Metro ticket fare from {source} to {destination}",
+       "Cost of metro ticket from {source} to {destination}",
+      "How much is the metro ticket from {source} to {destination}?"
+      ],
+      "responses": [
+      "Metro ticket fare is **{code}{fare}** from **{source}** to **{destination}**",
+      "From **{source}** to **{destination}**, the metro fare is **{fare}** rupees."
+      ]
+    },
+    {
+      "tag": "metro_train_switching",
+      "questions": [
+      "Where do I need to switch metro from {source} to {destination}",
+      "Where should I change metro line between {source} to {destination}?"
+      ],
+      "responses": [
+      "You need to switch metro at {switchStation} station by taking {endPoint} metro to {destination}",
+      "Change metro line at {switchStation} by taking {endPoint} metro to {destination}"
+      ]
+    },
+    {
+      "tag": "suburban_train_route_planning",
+      "questions": [
+        "Local trains from {source} to {destination}",
+        "Suburban trains from {source} to {destination}"
+      ],
+      "responses": [
+        "Local Trains from **{source}** to **{destination}**  \n {train_info}"
+      ]
+    },
+    {
+      "tag": "suburban_train_timing",
+      "questions": [
+        "When is the next suburban train to {destination} from {source}?",
+        "Next local train from {source} to {destination}",
+        "What time does the next suburban train arrive?"
+      ],
+      "responses": [
+        "The next suburban train to {destination } is at {time}.",
+        "Next local train from {source} to {destination} is at {time}"
+      ]
+    },
+    {
+      "tag": "suburban_train_fare",
+      "questions": [
+        "Local train ticket fare from {source} to {destination}",
+        "Ticket cost for local train from {source} to {destination}"
+      ],
+      "responses": [
+        "The local train ticket costs ₹{fare} from {source} to {destination}.",
+        "Fare from {source} to {destination} is ₹{fare}"
+      ]
+    },
+    {
+      "tag": "suburban_train_switching",
+      "questions": [
+        "Where do I need to local train from {source} to {destination}",
+      "Where should I change railway station between {source} to {destination}?"
+      ],
+      "responses": [
+        "You need to switch at {switchStation} railway station  and take {endPoint} local to {destination}.",
+        "Change train at {switchStation} railway station and take {endPoint} local"
+      ]
+    }
+  ]
+}
